@@ -1,1 +1,0 @@
-# pakistani-currency-detector
