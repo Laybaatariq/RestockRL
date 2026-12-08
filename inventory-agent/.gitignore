@@ -1,35 +1,15 @@
-# ----- Secrets -----
+# Secrets
 .env
 .env.*
 !.env.example
-kaggle.json
-*.token
-access_token
 
-# ----- Data -----
-ml-service/data/
-ml-service/models/
+# Data and trained models
+data/
+models/
 *.csv
 *.zip
 
-# ----- Python -----
+# Python / Jupyter
 __pycache__/
-*.py[cod]
-.pytest_cache/
-.venv/
-venv/
-*.egg-info/
-
-# ----- Jupyter / Colab -----
 .ipynb_checkpoints/
-**/.ipynb_checkpoints/
-
-# ----- Node (client aur server) -----
-node_modules/
-client/dist/
-server/.env
-
-# ----- OS / editor -----
-.DS_Store
-.vscode/
-.idea/
+.pytest_cache/
